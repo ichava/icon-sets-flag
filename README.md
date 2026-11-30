@@ -1,9 +1,10 @@
 # ichava/icon-sets-flag
 
-[![Packagist](https://img.shields.io/packagist/v/ichava/icon-sets-flag)](https://packagist.org/packages/ichava/icon-sets-flag)
 [![Tests](https://github.com/ichava/icon-sets-flag/actions/workflows/tests.yml/badge.svg)](https://github.com/ichava/icon-sets-flag/actions/workflows/tests.yml)
 [![Static analysis](https://github.com/ichava/icon-sets-flag/actions/workflows/code-quality.yml/badge.svg)](https://github.com/ichava/icon-sets-flag/actions/workflows/code-quality.yml)
 [![License MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+No registry badge: `ichava/icon-sets-flag` is not on Packagist, and installs come from the GitHub tags.
 
 > Country flag icons for the Ichava Laravel icon ecosystem: 542 SVGs, 271 flags in `4x3` and `1x1` ratios, vendored from `lipis/flag-icons`.
 
